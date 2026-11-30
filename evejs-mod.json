@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins/releases/download/v1.0.8/serenity-structure-skins-1.0.8.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins/releases/download/v1.0.9/serenity-structure-skins-1.0.9.zip"
     }
   ],
   "evejsVersions": [
@@ -30,7 +30,7 @@
   ],
   "repo": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins",
   "requiresRestart": true,
-  "sha256": "e48df84ccf70e9672d2a273a06b060d10e76b19d744721e509ee48c9c57e483a",
+  "sha256": "7887e9d755e461564da931549f4956ee0d333b41425f915cb51b710d16982e7c",
   "sizeBytes": 77972,
   "tags": [
     "建筑",
@@ -39,5 +39,5 @@
     "国服",
     "龙腾霄汉"
   ],
-  "version": "1.0.8"
+  "version": "1.0.9"
 }
