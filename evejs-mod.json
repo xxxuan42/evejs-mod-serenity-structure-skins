@@ -14,24 +14,25 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins/releases/download/v1.0.9/serenity-structure-skins-1.0.9.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins/releases/download/v1.1.1/serenity-structure-skins-1.1.1.zip"
     }
   ],
   "evejsVersions": [
+    "261130.2",
     "261126.2"
   ],
   "featured": false,
   "highlights": [],
   "history": [],
   "id": "serenity-structure-skins",
-  "publishedAt": "2026-11-30",
+  "publishedAt": "2026-12-01",
   "readme": [
     "- 模组不校验玩家是否拥有对应 SKIN 许可证；这是本地/私人服务器用的\n  直接应用方案。需要“必须持有许可证”时可以在此基础上加校验。\n- 服务端补丁只在内存里，磁盘上的 `server/` 文件不会被修改。"
   ],
   "repo": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins",
   "requiresRestart": true,
-  "sha256": "7887e9d755e461564da931549f4956ee0d333b41425f915cb51b710d16982e7c",
-  "sizeBytes": 77972,
+  "sha256": "237491c3703c857e3704fe3a72d0abf6b0ba7988a5be7975465a68d9f969af82",
+  "sizeBytes": 78944,
   "tags": [
     "建筑",
     "涂装",
@@ -39,5 +40,5 @@
     "国服",
     "龙腾霄汉"
   ],
-  "version": "1.0.9"
+  "version": "1.1.1"
 }
