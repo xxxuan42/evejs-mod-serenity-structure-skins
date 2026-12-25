@@ -8,31 +8,31 @@
   "changelog": "",
   "conflicts": [],
   "delisted": false,
-  "description": "国服建筑涂装（SKIN）与龙腾霄汉环绕龙。必须配合导入包 Serenity-Pack-3736098-to-3724492-v1.1.1.zip 才生效；下载：https://pan.baidu.com/s/1ycjkKDA7sgnzb2bqEXtzrw?pwd=yqdd （提取码 yqdd）。命令：/structureskin list 列出可用涂装；/structureskin apply <编号|序号> [建筑ID] 应用涂装，省略建筑ID时作用于最近建筑；/structureskin info 查看最近建筑与当前涂装；/structureskin clear [建筑ID] 取消涂装。Mod 本身无需执行安装脚本。",
+  "description": "国服建筑涂装（SKIN）与龙腾霄汉环绕龙。必须配合导入包 Serenity-Pack-3736098-to-3724492-v1.2.0.zip 才生效；下载：https://pan.baidu.com/s/1ycjkKDA7sgnzb2bqEXtzrw?pwd=yqdd （提取码 yqdd）。命令：/structureskin list 列出可用涂装；/structureskin apply <编号|序号> [建筑ID] 应用涂装，省略建筑ID时作用于最近建筑；/structureskin info 查看最近建筑与当前涂装；/structureskin clear [建筑ID] 取消涂装。Mod 本身无需执行安装脚本。",
   "displayName": "国服建筑涂装",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins/releases/download/v1.1.1/serenity-structure-skins-1.1.1.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins/releases/download/v1.1.2/serenity-structure-skins-1.1.2.zip"
     }
   ],
   "evejsVersions": [
-    "261130.2",
-    "261126.2"
+    "261223.2",
+    "261130.2"
   ],
   "featured": false,
   "highlights": [],
   "history": [],
   "id": "serenity-structure-skins",
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-25",
   "readme": [
     "- 模组不校验玩家是否拥有对应 SKIN 许可证；这是本地/私人服务器用的\n  直接应用方案。需要“必须持有许可证”时可以在此基础上加校验。\n- 服务端补丁只在内存里，磁盘上的 `server/` 文件不会被修改。"
   ],
   "repo": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins",
   "requiresRestart": true,
-  "sha256": "237491c3703c857e3704fe3a72d0abf6b0ba7988a5be7975465a68d9f969af82",
-  "sizeBytes": 78944,
+  "sha256": "9e138518d86e7db46d336b354842bf299d14a1fa1b170da2c10d1e24ff4a509e",
+  "sizeBytes": 80085,
   "tags": [
     "建筑",
     "涂装",
@@ -40,5 +40,5 @@
     "国服",
     "龙腾霄汉"
   ],
-  "version": "1.1.1"
+  "version": "1.1.2"
 }
